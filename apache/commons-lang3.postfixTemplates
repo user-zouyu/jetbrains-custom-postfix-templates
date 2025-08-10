@@ -1,0 +1,11 @@
+.empty: isEmpty
+    java.lang.String -> org.apache.commons.lang3.StringUtils.isEmpty($expr$)
+
+.nempty: isNotEmpty
+    java.lang.String -> org.apache.commons.lang3.StringUtils.isNotEmpty($expr$)
+
+.blank: isBlank
+    java.lang.String -> org.apache.commons.lang3.StringUtils.isBlank($expr$)
+
+.nblank: isNotBlank
+    java.lang.String -> org.apache.commons.lang3.StringUtils.isNotBlank($expr$)
